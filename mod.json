@@ -1,0 +1,24 @@
+{
+	"geode": "5.5.3",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "d3.bsodondeath",
+	"name": "BSOD on Death",
+	"version": "1.0.0",
+	"developer": "d3",
+	"description": "Causes a BSOD when the player dies lol",
+	"tags": ["joke"],
+
+	"settings": {
+		"bod_enabled": {
+			"name": "BSOD on Death",
+			"description": "Toggle BSOD on Death",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
